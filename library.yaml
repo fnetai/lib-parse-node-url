@@ -1,0 +1,4 @@
+name: fnet-parse-node-url
+bundleName: FNET_PARSE_NODE_URL
+devops:
+  staging: devops/staging.yaml

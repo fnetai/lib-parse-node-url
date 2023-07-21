@@ -1,0 +1,7 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@fnet/lib-parse-node-url"
+        version: 0.1.3
