@@ -3,5 +3,5 @@ targets:
     enabled: true
     deploy:
       params:
-        name: "@fnet/lib-parse-node-url"
-        version: 0.1.3
+        name: "@flownet/lib-parse-node-url"
+        version: 0.1.6

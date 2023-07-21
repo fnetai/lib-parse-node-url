@@ -1,9 +1,12 @@
-export default ({ url, base } = {}) => {
+"use strict";
+
+import parseUrl from "url-parse";
+
+export default ({ url, parser, baseUrl } = {}) => {
+
     if (!url) return null;
 
-    if (!URL.canParse(url)) return null;
-
-    const parsed = new URL(url, base);
+    const parsed = baseUrl ? parseUrl(url, baseUrl, parser) : parseUrl(url, parser);
 
     return parsed;
 }

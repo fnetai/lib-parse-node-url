@@ -1,4 +1,7 @@
-name: fnet-parse-node-url
-bundleName: FNET_PARSE_NODE_URL
+name: flownet-parse-node-url
+bundleName: FLOWNET_PARSE_NODE_URL
 devops:
   staging: devops/staging.yaml
+dependencies:
+  - package: url-parse
+    version: ^1
