@@ -4,4 +4,4 @@ targets:
     deploy:
       params:
         name: "@flownet/lib-parse-node-url"
-        version: 0.1.10
+        version: 0.1.11
