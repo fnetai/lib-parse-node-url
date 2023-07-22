@@ -1,4 +1,4 @@
-name: flownet-parse-node-url
+name: parse-node-url
 bundleName: FLOWNET_PARSE_NODE_URL
 dependencies:
   - package: url-parse
