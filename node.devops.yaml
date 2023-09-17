@@ -4,7 +4,7 @@ targets:
     deploy:
       params:
         name: "@flownet/lib-parse-node-url"
-        version: 0.1.13
+        version: 0.1.14
   - name: gitlab
     enabled: true
     deploy:
@@ -12,5 +12,5 @@ targets:
         name: lib-parse-node-url
         branch: staging
     build:
-      id: 7fae5342-3d3c-4f2b-9287-118d115bb728
-      ts: 1690233906298
+      id: 63ff3d81-1cd2-471c-a917-79d675ff6c35
+      ts: 1693517043905
