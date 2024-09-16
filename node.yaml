@@ -1,5 +1,4 @@
 name: parse-node-url
-bundleName: FLOWNET_PARSE_NODE_URL
-dependencies:
-  - package: url-parse
-    version: ^1
+
+npm::name: "@flownet/lib-parse-node-url"
+s::repo.url: https://gitlab.com/fnetai/lib-parse-node-url.git

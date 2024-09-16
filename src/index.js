@@ -1,5 +1,3 @@
-"use strict";
-
 import parseUrl from "url-parse";
 
 export default ({ url, parser, baseUrl } = {}) => {

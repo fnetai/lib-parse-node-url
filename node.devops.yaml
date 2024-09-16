@@ -1,19 +1,6 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/lib-parse-node-url"
-        version: 0.1.16
-    build:
-      id: NWWVxpnYKQOa_VV1jtIovH4Q
-      ts: 1696559230129
-  - name: gitlab
-    enabled: true
-    deploy:
-      params:
-        name: lib-parse-node-url
-        branch: staging
-    build:
-      id: NWWVxpnYKQOa_VV1jtIovH4Q
-      ts: 1696559236557
+    params:
+      name: "@flownet/lib-parse-node-url"
+      version: 0.1.17
