@@ -1,6 +1,0 @@
-targets:
-  - name: npm
-    enabled: true
-    params:
-      name: "@flownet/lib-parse-node-url"
-      version: 0.1.17
