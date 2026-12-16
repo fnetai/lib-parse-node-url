@@ -3,4 +3,4 @@ npm-publish:
   enabled: true
   version: 0.1.18
   params:
-    name: "@flownet/lib-parse-node-url"
+    name: "@fnet/parse-node-url"
