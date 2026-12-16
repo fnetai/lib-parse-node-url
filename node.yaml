@@ -1,8 +1,0 @@
-name: parse-node-url
-
-ai::name: "@flownet/lib-parse-node-url"
-s::repo.url: https://gitlab.com/fnetai/lib-parse-node-url.git
-
-features:
-  app: false
-  cli: false

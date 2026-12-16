@@ -1,0 +1,14 @@
+# What this repo tells the Flownet expert about itself.
+#
+# Everything under .justai/ is synced by fnetai/expert-sync into the `flownet` dataset (the
+# action's default, so no `dataset:` line). .justai/expert/reference/parse-node-url.md is the
+# reference: what the node splits, its input and output, how the Flownet CLI reads a library
+# reference with it, how to build and test it, and the move of its npm name from @flownet to
+# @fnet.
+#
+# Sources synced with it:
+#
+#   src/     the node (index.js)
+sources:
+  - dir: src
+    patterns: ["*"]
