@@ -89,7 +89,7 @@ The deploy target (`fnet/targets.yaml`, `npm-publish`) carries the version on: t
 ## Build, test and run
 
 ```sh
-fnode build          # builds .workspace/dist (esm and cjs); no cli (features.cli: false)
+fnode build          # builds .workspace/bun/dist (esm and cjs); no cli (features.cli: false)
 bun test test        # test/parse-node-url.test.js
 ```
 

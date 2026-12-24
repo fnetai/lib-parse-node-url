@@ -1,5 +1,5 @@
 import { test, expect } from 'bun:test';
-import parseNodeUrl from '../.workspace/dist/default/esm/index.js';
+import parseNodeUrl from '../.workspace/bun/dist/default/esm/index.js';
 
 const parts = (parsed) => parsed && {
   protocol: parsed.protocol, host: parsed.host, pathname: parsed.pathname, query: parsed.query, hash: parsed.hash
